@@ -10,8 +10,7 @@ function group(prefix, property, values) {
 
 const edges = { start: 'flex-start', center: 'center', end: 'flex-end' }
 
-// [class, property, value]. l-row and l-col only set the direction, so they work with both
-// l-flex and l-inline-flex.
+// [class, property, value]
 const rules = [
   ['l-flex', 'display', 'flex'],
   ['l-inline-flex', 'display', 'inline-flex'],
