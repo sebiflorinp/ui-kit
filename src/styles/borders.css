@@ -10,23 +10,7 @@
   --radius-full: 9999px;
 }
 
-:where(
-  .b-solid,
-  .b-dashed,
-  .b-dotted,
-  .bt-1,
-  .bt-2,
-  .bt-4,
-  .br-1,
-  .br-2,
-  .br-4,
-  .bb-1,
-  .bb-2,
-  .bb-4,
-  .bl-1,
-  .bl-2,
-  .bl-4
-) {
+:where(.b-solid, .b-dashed, .b-dotted, .bt-1, .bt-2, .bt-4, .br-1, .br-2, .br-4, .bb-1, .bb-2, .bb-4, .bl-1, .bl-2, .bl-4) {
   border-width: 0;
 }
 

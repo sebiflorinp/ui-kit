@@ -2,7 +2,6 @@
 import { writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 
-// Pixels. Widths stay in px, radii are emitted in rem. The 0 and none classes have no variable.
 const widths = [1, 2, 4]
 const radii = { sm: 4, md: 8, lg: 12 }
 
@@ -22,9 +21,7 @@ const variables = {
   '--radius-full': '9999px',
 }
 
-// Clears every side first, so that no other border shows: a style class alone draws nothing, and
-// a one-side class replaces the native borders of hr, input or button. The -0 classes are left out,
-// so that bt-0 removes only the top. :where() has no specificity, so any width class wins.
+// Lets bt-1 replace native borders (hr, input). bt-0 is left out so it removes only the top.
 const oneSide = Object.keys(sides).filter((prefix) => prefix !== 'b')
 const cleared = [
   ...styles.map((style) => `.b-${style}`),
@@ -32,8 +29,7 @@ const cleared = [
 ]
 const clearRule = rule(`:where(${cleared.join(', ')})`, { 'border-width': '0' })
 
-// Only longhands, so that the c-border-* colors are never overridden. All sides come first, so
-// that a single side overrides them.
+// Longhands only, so c-border-* colors survive.
 const widthRules = Object.entries(sides).flatMap(([prefix, side]) =>
   [0, ...widths].map((px) =>
     rule(`.${prefix}-${px}`, {
@@ -43,7 +39,6 @@ const widthRules = Object.entries(sides).flatMap(([prefix, side]) =>
   ),
 )
 
-// After the width classes, to override their solid.
 const styleRules = styles.map((style) => rule(`.b-${style}`, { 'border-style': style }))
 
 const radiusRules = ['none', ...Object.keys(radii), 'full'].map((size) =>
