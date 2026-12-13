@@ -1,0 +1,34 @@
+/*
+ * Base reset. :where() gives the selectors zero specificity (the ::before and ::after ones
+ * cannot go inside it), so any class overrides them.
+ */
+:where(*),
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+:where(body, h1, h2, h3, h4, h5, h6, p, figure) {
+  margin: 0;
+}
+
+:where(body) {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+  color: var(--c-gray-9);
+  background-color: var(--c-white);
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+}
+
+:where(img) {
+  max-width: 100%;
+}
+
+/* Keeps the ratio of a shrunk image, without overriding a lone width or height attribute. */
+:where(img[width][height]) {
+  height: auto;
+}

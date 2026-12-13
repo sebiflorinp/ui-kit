@@ -17,3 +17,8 @@
   width: 100%;
   white-space: normal;
 }
+
+.table th:last-child,
+.table td:last-child {
+  padding-right: 0;
+}

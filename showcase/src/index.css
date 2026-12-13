@@ -1,14 +1,10 @@
 :root {
-  --showcase-bg: #ffffff;
   --showcase-text: #212529;
   --showcase-line: #dee2e6;
   --showcase-space: 1rem;
-  --showcase-font: system-ui, sans-serif;
 }
 
-body {
-  margin: 0;
-  background: var(--showcase-bg);
-  color: var(--showcase-text);
-  font-family: var(--showcase-font);
+/* The reset sets an explicit body size, so browsers no longer shrink monospace text themselves. */
+code {
+  font-size: 0.8125em;
 }
