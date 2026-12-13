@@ -1,0 +1,32 @@
+.tables {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: calc(var(--showcase-space) * 3);
+}
+
+.table {
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--showcase-line);
+  padding: calc(var(--showcase-space) / 4) var(--showcase-space) calc(var(--showcase-space) / 4) 0;
+  white-space: nowrap;
+}
+
+.table th:last-child,
+.table td:last-child {
+  min-width: 4rem;
+}
+
+.bar {
+  height: calc(var(--showcase-space) / 2);
+  background: var(--showcase-text);
+}
+
+.note {
+  margin: var(--showcase-space) 0 0;
+}

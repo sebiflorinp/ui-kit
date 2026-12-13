@@ -3,6 +3,7 @@ import styles from './App.module.css'
 import { Section } from './Section'
 import { TypographySection } from './sections/TypographySection'
 import { ColorsSection } from './sections/ColorsSection'
+import { SpacingSection } from './sections/SpacingSection'
 
 export function App() {
   return (
@@ -14,6 +15,7 @@ export function App() {
       </Section>
       <TypographySection />
       <ColorsSection />
+      <SpacingSection />
     </main>
   )
 }
