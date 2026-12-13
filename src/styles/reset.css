@@ -1,8 +1,5 @@
-/*
- * Base reset. :where() gives the selectors zero specificity (the ::before and ::after ones
- * cannot go inside it), so any class overrides them.
- */
-:where(*),
+/* A simple reset. :where() keeps specificity at zero, so any class overrides it. */
+*,
 ::before,
 ::after {
   box-sizing: border-box;
@@ -26,9 +23,5 @@
 
 :where(img) {
   max-width: 100%;
-}
-
-/* Keeps the ratio of a shrunk image, without overriding a lone width or height attribute. */
-:where(img[width][height]) {
   height: auto;
 }
