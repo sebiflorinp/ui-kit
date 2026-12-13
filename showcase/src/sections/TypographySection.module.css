@@ -16,4 +16,5 @@
 .table td:last-child {
   width: 100%;
   white-space: normal;
+  padding-right: 0;
 }

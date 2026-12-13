@@ -1,0 +1,27 @@
+/* A simple reset. :where() keeps specificity at zero, so any class overrides it. */
+*,
+::before,
+::after {
+  box-sizing: border-box;
+}
+
+:where(body, h1, h2, h3, h4, h5, h6, p, figure) {
+  margin: 0;
+}
+
+:where(body) {
+  font-family: var(--font-sans);
+  font-size: var(--font-size-md);
+  line-height: 1.5;
+  color: var(--c-gray-9);
+  background-color: var(--c-white);
+}
+
+:where(button, input, select, textarea) {
+  font: inherit;
+}
+
+:where(img) {
+  max-width: 100%;
+  height: auto;
+}
