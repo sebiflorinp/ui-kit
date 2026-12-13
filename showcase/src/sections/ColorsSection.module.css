@@ -1,0 +1,36 @@
+.usage {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--showcase-space);
+  margin: 0 0 var(--showcase-space);
+}
+
+.bordered {
+  border-width: 1px;
+  border-style: solid;
+}
+
+.scroller {
+  overflow-x: auto;
+}
+
+.grid {
+  display: grid;
+  gap: calc(var(--showcase-space) / 2);
+  min-width: 45rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(10, 1fr);
+  gap: calc(var(--showcase-space) / 4);
+}
+
+.swatch {
+  height: 2rem;
+  border: 1px solid var(--showcase-line);
+}
+
+.label {
+  font-size: 0.75rem;
+}
