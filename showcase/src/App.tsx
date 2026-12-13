@@ -1,6 +1,7 @@
 import { version } from 'ui-kit'
 import styles from './App.module.css'
 import { Section } from './Section'
+import { ResetSection } from './sections/ResetSection'
 import { TypographySection } from './sections/TypographySection'
 import { ColorsSection } from './sections/ColorsSection'
 import { SpacingSection } from './sections/SpacingSection'
@@ -13,6 +14,7 @@ export function App() {
       <Section title="Package">
         <code>version</code>: {version}
       </Section>
+      <ResetSection />
       <TypographySection />
       <ColorsSection />
       <SpacingSection />

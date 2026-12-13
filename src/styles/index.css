@@ -2,6 +2,7 @@
  * The kit's single stylesheet entry, built to dist/styles.css.
  * Add one @import per stylesheet. The reset goes first, so that classes override it.
  */
+@import './reset.css';
 @import './typography.css';
 @import './colors.css';
 @import './spacing.css';

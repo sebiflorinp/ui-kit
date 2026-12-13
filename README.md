@@ -18,6 +18,13 @@ import { version } from 'ui-kit'
 import 'ui-kit/styles.css' // all the kit's styles, once, at the app's entry
 ```
 
+## Base reset
+
+`ui-kit/styles.css` also resets the page: `border-box` sizing, no margins on the body, headings,
+paragraphs and figures, the sans font at `md` size with line height 1.5 in dark gray on white,
+inherited fonts in form controls, and images no wider than their container. Its selectors have no
+specificity (`::before` and `::after` aside), so any class overrides it.
+
 ## Typography
 
 `t-sans` is Inter, bundled in the stylesheet (Latin and Latin Extended).
