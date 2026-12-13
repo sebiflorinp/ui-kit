@@ -1,0 +1,32 @@
+.row {
+  display: flex;
+  align-items: center;
+  gap: var(--showcase-space);
+  margin-bottom: var(--showcase-space);
+}
+
+.step {
+  min-width: 3ch;
+}
+
+.outline {
+  border: 1px dashed var(--showcase-text);
+}
+
+.pair {
+  display: flex;
+}
+
+.box {
+  width: var(--showcase-space);
+  height: var(--showcase-space);
+  background: var(--showcase-text);
+}
+
+.heading {
+  font-size: 1rem;
+}
+
+.names {
+  margin: 0 0 var(--showcase-space);
+}

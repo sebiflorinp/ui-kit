@@ -22,7 +22,8 @@
     "prepare": "npm run build",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "generate:spacing": "node scripts/generate-spacing.mjs"
   },
   "peerDependencies": {
     "react": "^19.0.0"
