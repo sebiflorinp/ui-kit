@@ -3,3 +3,4 @@
  * Add one @import per stylesheet. The reset goes first, so that classes override it.
  */
 @import './typography.css';
+@import './colors.css';
