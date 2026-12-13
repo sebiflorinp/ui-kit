@@ -1,0 +1,10 @@
+.page {
+  max-width: 60rem;
+  margin: 0 auto;
+  padding: var(--showcase-space);
+}
+
+.title {
+  margin: 0 0 var(--showcase-space);
+  font-size: 1.25rem;
+}

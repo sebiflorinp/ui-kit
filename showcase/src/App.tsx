@@ -1,0 +1,15 @@
+import { version } from 'ui-kit'
+import styles from './App.module.css'
+import { Section } from './Section'
+
+export function App() {
+  return (
+    <main className={styles.page}>
+      <h1 className={styles.title}>ui-kit {version}</h1>
+      {/* One Section per kit item. */}
+      <Section title="Package">
+        <code>version</code>: {version}
+      </Section>
+    </main>
+  )
+}
