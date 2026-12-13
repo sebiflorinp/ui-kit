@@ -1,0 +1,71 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--showcase-line);
+  padding: calc(var(--showcase-space) / 2) var(--showcase-space) calc(var(--showcase-space) / 2) 0;
+  vertical-align: top;
+}
+
+.table th:last-child,
+.table td:last-child {
+  width: 100%;
+  padding-right: 0;
+}
+
+.example {
+  max-width: 32rem;
+}
+
+.frame {
+  border: 1px dashed var(--showcase-line);
+  padding: calc(var(--showcase-space) / 4);
+}
+
+.wide > * {
+  width: calc(var(--showcase-space) * 3);
+}
+
+.tall {
+  height: calc(var(--showcase-space) * 4);
+}
+
+.box {
+  border: 1px solid var(--showcase-text);
+  padding: 0 calc(var(--showcase-space) / 2);
+  text-align: center;
+}
+
+.note {
+  margin: var(--showcase-space) 0 0;
+}
+
+.name {
+  display: block;
+  white-space: nowrap;
+}
+
+/* Narrow screens: each example goes under its class names. */
+@media (max-width: 40rem) {
+  .table thead {
+    display: none;
+  }
+
+  .table td {
+    display: block;
+  }
+
+  .table td:first-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  /* Narrower boxes, so that the examples fit a phone. */
+  .box {
+    padding: 0 calc(var(--showcase-space) / 8);
+  }
+}
