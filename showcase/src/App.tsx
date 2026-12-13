@@ -1,6 +1,7 @@
 import { version } from 'ui-kit'
 import styles from './App.module.css'
 import { Section } from './Section'
+import { ColorsSection } from './sections/ColorsSection'
 
 export function App() {
   return (
@@ -10,6 +11,7 @@ export function App() {
       <Section title="Package">
         <code>version</code>: {version}
       </Section>
+      <ColorsSection />
     </main>
   )
 }

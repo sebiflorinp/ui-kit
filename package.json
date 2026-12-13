@@ -22,7 +22,8 @@
     "prepare": "npm run build",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "format:check": "prettier --check ."
+    "format:check": "prettier --check .",
+    "generate:colors": "node scripts/generate-colors.mjs"
   },
   "peerDependencies": {
     "react": "^19.0.0"
@@ -36,6 +37,7 @@
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-react-hooks": "^7.1.1",
+    "open-color": "^1.9.1",
     "prettier": "^3.10.2",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

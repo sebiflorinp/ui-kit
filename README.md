@@ -18,6 +18,20 @@ import { version } from 'ui-kit'
 import 'ui-kit/styles.css' // all the kit's styles, once, at the app's entry
 ```
 
+## Colors
+
+`c-<color>` (text), `c-bg-<color>` and `c-border-<color>` (border color only), where `<color>` is
+`white`, `black` or `<hue>-<0..9>` from [Open Color](https://yeun.github.io/open-color/), such as
+`blue-6`. Override a color by setting its variable after importing the stylesheet:
+
+```css
+:root {
+  --c-blue-6: #0b5fff;
+}
+```
+
+`src/styles/colors.css` is generated: `npm run generate:colors`.
+
 ## Develop
 
     npm install
