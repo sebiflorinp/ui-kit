@@ -25,7 +25,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "generate:colors": "node scripts/generate-colors.mjs",
-    "generate:spacing": "node scripts/generate-spacing.mjs"
+    "generate:spacing": "node scripts/generate-spacing.mjs",
+    "generate:borders": "node scripts/generate-borders.mjs"
   },
   "peerDependencies": {
     "react": "^19.0.0"
