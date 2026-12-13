@@ -1,0 +1,88 @@
+/* Inter, for a real medium (500) weight. SIL OFL 1.1, see licenses/Inter-OFL.txt. */
+@font-face {
+  font-family: 'Inter Variable';
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/inter/files/inter-latin-ext-wght-normal.woff2') format('woff2');
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329,
+    U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F,
+    U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Inter Variable';
+  font-display: swap;
+  font-weight: 100 900;
+  src: url('@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2');
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329,
+    U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  --font-sans:
+    'Inter Variable', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial,
+    sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-md: 1rem;
+  --font-size-lg: 1.25rem;
+  --font-size-xl: 1.5rem;
+  --font-size-2xl: 2rem;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+.t-sans {
+  font-family: var(--font-sans);
+}
+
+.t-mono {
+  font-family: var(--font-mono);
+}
+
+.t-xs {
+  font-size: var(--font-size-xs);
+}
+
+.t-sm {
+  font-size: var(--font-size-sm);
+}
+
+.t-md {
+  font-size: var(--font-size-md);
+}
+
+.t-lg {
+  font-size: var(--font-size-lg);
+}
+
+.t-xl {
+  font-size: var(--font-size-xl);
+}
+
+.t-2xl {
+  font-size: var(--font-size-2xl);
+}
+
+.t-regular {
+  font-weight: var(--font-weight-regular);
+}
+
+.t-medium {
+  font-weight: var(--font-weight-medium);
+}
+
+.t-semibold {
+  font-weight: var(--font-weight-semibold);
+}
+
+.t-bold {
+  font-weight: var(--font-weight-bold);
+}
