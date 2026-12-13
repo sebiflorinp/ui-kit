@@ -4,6 +4,7 @@ import { Section } from './Section'
 import { TypographySection } from './sections/TypographySection'
 import { ColorsSection } from './sections/ColorsSection'
 import { SpacingSection } from './sections/SpacingSection'
+import { BordersSection } from './sections/BordersSection'
 
 export function App() {
   return (
@@ -16,6 +17,7 @@ export function App() {
       <TypographySection />
       <ColorsSection />
       <SpacingSection />
+      <BordersSection />
     </main>
   )
 }

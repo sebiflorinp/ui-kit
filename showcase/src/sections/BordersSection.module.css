@@ -1,0 +1,34 @@
+.scroller {
+  overflow-x: auto;
+}
+
+.table {
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  padding: calc(var(--showcase-space) / 4) calc(var(--showcase-space) / 2)
+    calc(var(--showcase-space) / 4) 0;
+  white-space: nowrap;
+}
+
+.sample {
+  display: block;
+  min-width: 3rem;
+  padding: calc(var(--showcase-space) / 4) calc(var(--showcase-space) / 2);
+  text-align: center;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: calc(var(--showcase-space) / 2);
+  margin-top: var(--showcase-space);
+}
+
+.label {
+  min-width: 4rem;
+}

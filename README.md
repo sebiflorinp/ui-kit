@@ -49,6 +49,15 @@ margin, and `s-gap-*`. Steps: `0`, `xs`, `sm`, `md`, `lg`, `xl`, `2xl`. To chang
 `src/styles/spacing.css` is generated: edit `scripts/generate-spacing.mjs`, then run
 `npm run generate:spacing`.
 
+## Borders
+
+Width classes `b-0`, `b-1`, `b-2`, `b-4` (the same for `bt`, `br`, `bb`, `bl`) draw a solid
+border; `b-dashed`, `b-dotted` and `b-solid` change the style of a width class. Radius:
+`b-rounded-none`, `-sm`, `-md`, `-lg`, `-full`. Color comes from `c-border-*`. To change a value,
+override `--border-width-<1|2|4>` or `--radius-<sm|md|lg|full>` on `:root`.
+
+`src/styles/borders.css` is generated: `npm run generate:borders`.
+
 ## Develop
 
     npm install
