@@ -15,6 +15,7 @@ The repo is public, so no access setup is needed.
 
 ```ts
 import { version } from 'ui-kit'
+import 'ui-kit/styles.css' // all the kit's styles, once, at the app's entry
 ```
 
 ## Develop

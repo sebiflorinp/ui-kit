@@ -11,8 +11,10 @@
     "skipLibCheck": true,
     "noEmit": true,
     "paths": {
-      "ui-kit": ["./src/index.ts"]
-    }
+      "ui-kit": ["./src/index.ts"],
+      "ui-kit/styles.css": ["./src/styles/index.css"]
+    },
+    "types": ["vite/client"]
   },
   "include": ["src", "vite.config.ts", "showcase/src", "showcase/vite.config.ts"]
 }
