@@ -1,0 +1,9 @@
+.section {
+  border-top: 1px solid var(--showcase-line);
+  padding: var(--showcase-space) 0;
+}
+
+.title {
+  margin: 0 0 var(--showcase-space);
+  font-size: 1rem;
+}

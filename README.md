@@ -17,6 +17,8 @@ import { version } from 'ui-kit'
 ## Develop
 
     npm install
+    npm run dev           # showcase page
     npm run build
+    npm run typecheck
     npm run lint
     npm run format:check
