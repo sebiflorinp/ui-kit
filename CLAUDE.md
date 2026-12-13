@@ -9,3 +9,5 @@ showcase page in `showcase/`.
 - The showcase imports the kit by name (`ui-kit`), never by relative path.
 - Keep the showcase plain: no gradients, glass effects, drop shadows, emojis, hero banner or
   marketing copy.
+- Every new stylesheet goes in `src/styles/` and is added to `src/styles/index.css` with an
+  `@import`. The reset stays first.
