@@ -2,7 +2,7 @@ import { Section } from '../Section'
 import styles from './TypographySection.module.css'
 
 const samples = [
-  ['t-sans', 'system sans'],
+  ['t-sans', 'Inter'],
   ['t-mono', 'system monospace'],
   ['t-xs', '12px'],
   ['t-sm', '14px'],
@@ -34,7 +34,9 @@ export function TypographySection() {
                 <code>{name}</code>
               </td>
               <td>{value}</td>
-              <td className={name}>The quick brown fox jumps over 0123456789</td>
+              <td className={name === 't-mono' ? name : `t-sans ${name}`}>
+                The quick brown fox jumps over 0123456789
+              </td>
             </tr>
           ))}
         </tbody>
