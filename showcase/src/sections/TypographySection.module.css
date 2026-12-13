@@ -1,0 +1,19 @@
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.table th,
+.table td {
+  border-bottom: 1px solid var(--showcase-line);
+  padding: calc(var(--showcase-space) / 4) var(--showcase-space) calc(var(--showcase-space) / 4) 0;
+  vertical-align: baseline;
+  white-space: nowrap;
+}
+
+.table th:last-child,
+.table td:last-child {
+  width: 100%;
+  white-space: normal;
+}

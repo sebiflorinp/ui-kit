@@ -18,6 +18,12 @@ import { version } from 'ui-kit'
 import 'ui-kit/styles.css' // all the kit's styles, once, at the app's entry
 ```
 
+## Typography
+
+Global classes: `t-sans`, `t-mono`; `t-xs` to `t-2xl` (size); `t-regular`, `t-medium`,
+`t-semibold`, `t-bold` (weight). To change a value, override its variable (`--font-sans`,
+`--font-size-md`, `--font-weight-bold`, ...) in `:root`, in CSS loaded after `ui-kit/styles.css`.
+
 ## Develop
 
     npm install
