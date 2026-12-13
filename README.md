@@ -80,6 +80,8 @@ stylesheet.
 
 ## Develop
 
+`npm run generate` rewrites all generated stylesheets.
+
     npm install
     npm run dev           # showcase page
     npm run build

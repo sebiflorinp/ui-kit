@@ -24,6 +24,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "generate": "npm run generate:colors && npm run generate:spacing && npm run generate:layout && npm run generate:borders",
     "generate:colors": "node scripts/generate-colors.mjs",
     "generate:spacing": "node scripts/generate-spacing.mjs",
     "generate:layout": "node scripts/generate-layout.mjs",
