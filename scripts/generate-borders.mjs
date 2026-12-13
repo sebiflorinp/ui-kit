@@ -27,7 +27,7 @@ const cleared = [
   ...styles.map((style) => `.b-${style}`),
   ...oneSide.flatMap((prefix) => widths.map((px) => `.${prefix}-${px}`)),
 ]
-const clearRule = rule(`:where(${cleared.join(', ')})`, { 'border-width': '0' })
+const clearRule = rule(`:where(\n  ${cleared.join(',\n  ')}\n)`, { 'border-width': '0' })
 
 // Longhands only, so c-border-* colors survive.
 const widthRules = Object.entries(sides).flatMap(([prefix, side]) =>
