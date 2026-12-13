@@ -1,3 +1,22 @@
 # ui-kit
 
 Personal design system for React and TypeScript projects.
+
+## Install
+
+In a React 19 project, pin a release tag:
+
+    npm install github:sebiflorinp/ui-kit#v0.1.0
+
+The package builds itself on install. The repo is private, so Git needs access to it.
+
+```ts
+import { version } from 'ui-kit'
+```
+
+## Develop
+
+    npm install
+    npm run build
+    npm run lint
+    npm run format:check
