@@ -56,6 +56,16 @@ margin, and `s-gap-*`. Steps: `0`, `xs`, `sm`, `md`, `lg`, `xl`, `2xl`. To chang
 `src/styles/spacing.css` is generated: edit `scripts/generate-spacing.mjs`, then run
 `npm run generate:spacing`.
 
+## Layout
+
+- Flex: `l-flex` or `l-inline-flex`, with `l-row`, `l-col`, `l-wrap`, `l-nowrap`, `l-justify-*` and
+  `l-items-*`; on items, `l-flex-1`, `l-flex-auto`, `l-flex-none`.
+- Grid: `l-grid`, `l-cols-1` to `l-cols-12`; on items, `l-span-1` to `l-span-12`. A span larger than the column
+  count adds extra columns.
+
+Set gaps with `s-gap-*`. `src/styles/layout.css` is generated: edit `scripts/generate-layout.mjs`,
+then run `npm run generate:layout`.
+
 ## Borders
 
 Width classes `b-0`, `b-1`, `b-2`, `b-4` (the same for `bt`, `br`, `bb`, `bl`) draw a solid

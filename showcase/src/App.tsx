@@ -5,6 +5,7 @@ import { ResetSection } from './sections/ResetSection'
 import { TypographySection } from './sections/TypographySection'
 import { ColorsSection } from './sections/ColorsSection'
 import { SpacingSection } from './sections/SpacingSection'
+import { LayoutSection } from './sections/LayoutSection'
 import { BordersSection } from './sections/BordersSection'
 
 export function App() {
@@ -19,6 +20,7 @@ export function App() {
       <TypographySection />
       <ColorsSection />
       <SpacingSection />
+      <LayoutSection />
       <BordersSection />
     </main>
   )
